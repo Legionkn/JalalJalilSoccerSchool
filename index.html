@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JJSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+      <style>
+    /* Smooth perspective for 3D tilt */
+    .card {
+      perspective: 1000px;
+    }
+    .card-inner {
+      transition: transform 0.3s ease;
+      transform-style: preserve-3d;
+    }
+  </style>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .logo-img {
+      filter: grayscale(100%) brightness(70%);
+      transition: all 0.3s ease;
+    }
+
+    .logo-card:hover .logo-img {
+      filter: grayscale(0%) brightness(100%);
+      transform: scale(1.05);
+    }
+  </style>
+
+
+</head>
+</head>
+<body class="bg-yellow-600">
+
+
+<!-- Navbar START -->
+<nav class="bg-gray-300 fixed w-full z-20 top-0 start-0 border-b border-default">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="/index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="/foto/LOGO JJS.jpeg" class="h-7" alt="Flowbite Logo" />
+        <span class="text-yellow-600 text-xl text-heading font-semibold whitespace-nowrap">JALAL JALIL SOCCER SCHOOL</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden bg-yellow-600 hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-secondary-soft">
+        <li>
+          <a href="/Tentang Kami/index.html" class="block py-2 px-3 text-heading rounded hover:bg-white md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-yellow-600">TENTANG KAMI</a>
+        </li>
+        <li>
+          <a href="/COACH/index.html" class="block py-2 px-3 text-heading rounded hover:bg-white md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-yellow-600 text-yellow-600">COACHES</a>
+        </li>
+        <li>
+          <a href="/Hubungi Kami/index.html" class="block py-2 px-3 text-heading rounded hover:bg-white md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-yellow-600">HUBUNGI KAMI</a>
+        </li>
+        <li>
+          <a href="/Merchandise/index.html" class="block py-2 px-3 text-heading rounded hover:bg-white md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-yellow-600">MERCHANDHISE</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Navbar End -->
+
+
+
+
+<!-- HERO START -->
+<!-- Hero Model 1: Full Background Image -->
+    <section class=" min-h-screen flex items-center justify-center bg-gray-900">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20" style="background-image: url(/foto/JJSS\ 1.jpeg)"></div>
+        
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+
+        <!-- Content -->
+        <div class="relative max-w-7xl mx-auto w-full py-12 md:py-20 px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Badge -->
+
+            <!-- Main Heading -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
+                SELAMAT DATANG 
+                <span class="text-gray-300 block mt-2">DI JALAL JALIL SOCCER SCHOOL</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="text-base sm:text-lg md:text-xl text-gray-300 mb-6 sm:mb-8 leading-relaxed max-w-3xl mx-auto">
+                Kami membentuk pemain sepak bola muda berkarakter dan berprestasi melalui latihan yang terstruktur, aman, dan menyenangkan bersama pelatih berpengalaman, sekaligus menanamkan disiplin, kerja sama, dan sportivitas agar setiap anak berkembang percaya diri dan siap meraih prestasi di dalam maupun di luar lapangan.
+            </p>
+
+            <!-- CTA Buttons -->
+<a href="/COACH/index.html">
+              <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
+                <button class="px-6 sm:px-8 py-3 sm:py-4 bg-white text-black text-base sm:text-lg font-medium hover:bg-gray-100 transition-colors whitespace-nowrap">
+                    GRATIS 2 KALI TRIAL LATIHAN UNTUK CALON MURID BARU
+                </button>
+            </div>
+</a>
+
+            <a href="https://wa.me/62895405441428?text=Halo Admin SSB Jalal Jalil, saya ingin mendaftarkan anak saya untuk bergabung. Mohon info usia yang diterima, jadwal latihan, dan biaya pendaftarannya ya. Terima kasih.">
+            <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-4 justify-center">
+                <button class="px-6 sm:px-8 py-3 sm:py-4 bg-transparent text-white border border-white text-base sm:text-lg font-medium hover:bg-white hover:text-black transition-colors whitespace-nowrap">
+                    GABUNG SEKARANG
+                </button>
+            </div>
+            </a>
+
+            <!-- Stats -->
+
+
+        <!-- Scroll Indicator -->
+
+    </section>
+<!-- Hero end -->
+
+
+
+
+
+<!-- about start -->
+<section class="bg-gray-100">
+    <div class="container mx-auto py-16 px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+            <div class="max-w-lg">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">TENTANG KAMI</h2>
+                <p class="mt-4 text-gray-600 text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed quis
+                    eros at lacus feugiat hendrerit sed ut tortor. Suspendisse et magna quis elit efficitur consequat.
+                    Mauris eleifend velit a pretium iaculis. Donec sagittis velit et magna euismod, vel aliquet nulla
+                    malesuada. Nunc pharetra massa lectus, a fermentum arcu volutpat vel.</p>
+                <div class="mt-8">
+                    <a href="/Tentang Kami/index.html" class="text-yellow-600 hover:text-yellow-600 font-medium">Pelajari Lebih Lanjut
+                        <span class="ml-2">&#8594;</span></a>
+                </div>
+            </div>
+            <div class="mt-12 md:mt-0">
+                <img src="/foto/LOGO JJS.jpeg" alt="About Us Image" class="object-cover rounded-lg shadow-md">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- about end -->
+
+
+
+
+
+
+
+
+
+
+<!-- card START -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl mt-2 mb-2 mx-auto">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="card-inner bg-white rounded-2xl shadow-2xl overflow-hidden cursor-pointer transform transition duration-500">
+        <img src="/foto/JJSS 1.jpeg" alt="Card Image" class="w-full h-52 object-cover">
+        <div class="p-6 text-center">
+          <h2 class="text-xl font-bold text-gray-800 mb-2">MENGIKUTI BERBAGAI KOMPETISI</h2>
+          <p class="text-gray-500 mb-4">Scale, tilt, and float on hover. Perfect for a portfolio or modern UI section.</p>
+<a href="/Galerry/index.html">
+                  <button class="px-6 py-2 rounded-full bg-gradient-to-r from-gray-300 to-yellow-600 text-dark font-semibold transition-transform duration-300 hover:scale-110 hover:from-yellow-600 hover:to-gray-300">
+            Read More
+          </button>
+</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <div class="card-inner bg-white rounded-2xl shadow-2xl overflow-hidden cursor-pointer transform transition duration-500">
+        <img src="/foto/LOGO JJS.jpeg" alt="Card Image" class="w-full h-52 object-cover">
+        <div class="p-6 text-center">
+          <h2 class="text-xl font-bold text-gray-800 mb-2">DILATIH COACH BERLISENSI</h2>
+          <p class="text-gray-500 mb-4">Scale, tilt, and float on hover. Perfect for a portfolio or modern UI section.</p>
+<a href="/COACH/index.html">
+              <button class="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-600 to-gray-300 text-dark font-semibold transition-transform duration-300 hover:scale-110 hover:from-gray-300 hover:to-yellow-600">
+            Read More
+          </button>
+</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="card-inner bg-white rounded-2xl shadow-2xl overflow-hidden cursor-pointer transform transition duration-500">
+        <img src="https://picsum.photos/400/250?random=3" alt="Card Image" class="w-full h-52 object-cover">
+        <div class="p-6 text-center">
+          <h2 class="text-xl font-bold text-gray-800 mb-2">DIKELOLA MANAJEMEN BERPENGALAMAN</h2>
+          <p class="text-gray-500 mb-4">Responsive, animated, and interactive 3D card. Duplicate as many as you want!</p>
+<a href="/Manajemen/index.html">
+              <button class="px-6 py-2 rounded-full bg-gradient-to-r from-gray-300 to-yellow-600 text-dark font-semibold transition-transform duration-300 hover:scale-110 hover:from-yellow-600 hover:to-gray-300">
+            Read More
+          </button>
+</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== JS for 3D tilt ===== -->
+  <script>
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+      const inner = card.querySelector('.card-inner');
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left; // x position within card
+        const y = e.clientY - rect.top;  // y position within card
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * 10; // max 10deg
+        const rotateY = ((x - centerX) / centerX) * -10;
+        inner.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        inner.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+      });
+    });
+  </script>
+<!-- card END -->
+
+
+
+
+
+
+<!-- accordion start -->
+<section class="py-10 bg-gray-50 sm:py-16 lg:py-24">
+    <div class="px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl font-bold leading-tight text-black sm:text-4xl lg:text-5xl">
+                Pertanyaan Paling Sering Ditanyakan?
+            </h2>
+        </div>
+        <div class="max-w-3xl mx-auto mt-8 space-y-4 md:mt-16">
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question1" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Apakah Itu SSB Jalal Jalil?</span>
+                    <svg id="arrow1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer1" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deleniti veritatis rem magni odio saepe eum sunt, tenetur in officiis illum ducimus quae, facilis veniam, ab esse repellendus minima harum inventore.</p>
+                </div>
+            </div>
+
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question2" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Bagaimana Cara Bergabung Dengan SSB Jalal Jalil?</span>
+                    <svg id="arrow2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer2" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos delectus doloremque doloribus quibusdam aliquid, unde laborum consectetur vitae in recusandae nihil est earum mollitia illum ab. Saepe eaque molestiae necessitatibus..</p>
+                </div>
+            </div>
+
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question3" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Berapa Usia Minimal Untuk Bergabung Dengan SSB Jalal Jalil?</span>
+                    <svg id="arrow3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer3" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit quisquam eligendi quae, illum harum nisi at sit a perspiciatis, possimus quis aliquid nam placeat enim reiciendis nostrum dolorum similique excepturi.</p>
+                </div>
+            </div>
+
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question4" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Apakah SSB Jalal Jalil Sering Mengkuti Kompetisi Atau Turnamen?</span>
+                    <svg id="arrow4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer4" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Yes, you can cancel your subscription at any time without any hidden fees. We believe in
+                        providing a hassle-free experience for our users.</p>
+                </div>
+            </div>
+
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question5" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Berapakah Biaya Pendaftaran Atau Iuran Bulanan Untuk Bergabung Dengan SSB Jalal Jalil?</span>
+                    <svg id="arrow4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer5" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias consequatur, neque unde nobis architecto debitis cupiditate nemo quisquam amet odit. Harum illum distinctio quos officia obcaecati molestias iste, explicabo tempora!</p>
+                </div>
+            </div>
+
+                        <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question4" data-state="closed" class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="flex text-lg font-semibold text-black">Dimana Tempat Latihan Jalal Jalil?</span>
+                    <svg id="arrow4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer6" style="display:none" class="px-4 pb-5 sm:px-6 sm:pb-6">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil in facilis id autem nesciunt nulla provident illo totam eius tempora hic quod minima veritatis omnis, natus, sunt fuga minus quos!</p>
+                </div>
+            </div>
+
+
+        </div>
+        <p class="text-center text-gray-600 textbase mt-9">
+            Still have questions?
+            <a href="https://wa.me/62895405441428"><span class="cursor-pointer font-medium text-tertiary transition-all duration-200 hover:text-tertiary focus:text-tertiary hover-underline">Contact our support</span></a>
+        </p>
+    </div>
+    <script>
+        // JavaScript to toggle the answers and rotate the arrows
+        document.querySelectorAll('[id^="question"]').forEach(function(button, index) {
+            button.addEventListener('click', function() {
+                var answer = document.getElementById('answer' + (index + 1));
+                var arrow = document.getElementById('arrow' + (index + 1));
+
+                if (answer.style.display === 'none' || answer.style.display === '') {
+                    answer.style.display = 'block';
+                    arrow.style.transform = 'rotate(0deg)';
+                } else {
+                    answer.style.display = 'none';
+                    arrow.style.transform = 'rotate(-180deg)';
+                }
+            });
+        });
+    </script>
+</section>
+ <!-- accordion end -->
+
+
+
+<!--  jadwal latihan start -->
+<div
+    class="fter:h-px my-2 flex items-center before:h-px before:flex-1  before:bg-gray-300 before:content-[''] after:h-px after:flex-1 after:bg-gray-300  after:content-['']">
+    <button type="button"
+        class="flex items-center rounded-full border border-gray-300 bg-secondary-50 px-3 py-2 text-center text-sm font-medium text-gray-900 bg-gray-100">
+        JADWAL LATIHAN
+    </button>
+</div>
+
+<ol class="border-s-2 border-info-100 mt-2 ms-3">
+  <!--First item-->
+  <li>
+    <div class="flex-start md:flex">
+      <div
+        class="-ms-[13px] flex h-[25px] w-[25px] items-center justify-center rounded-full bg-yellow-600 text-info-700">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="h-4 w-4">
+          <path
+            fill-rule="evenodd"
+            d="M6.75 2.25A.75.75 0 017.5 3v1.5h9V3A.75.75 0 0118 3v1.5h.75a3 3 0 013 3v11.25a3 3 0 01-3 3H5.25a3 3 0 01-3-3V7.5a3 3 0 013-3H6V3a.75.75 0 01.75-.75zm13.5 9a1.5 1.5 0 00-1.5-1.5H5.25a1.5 1.5 0 00-1.5 1.5v7.5a1.5 1.5 0 001.5 1.5h13.5a1.5 1.5 0 001.5-1.5v-7.5z"
+            clip-rule="evenodd" />
+        </svg>
+      </div>
+      <div
+        class="mb-10 ms-6 block max-w-md rounded-lg bg-neutral-50 p-6 shadow-md shadow-black/5 dark:bg-neutral-700 dark:shadow-black/10">
+        <div class="mb-4 flex justify-between">
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700"
+            >RABU</a
+          >
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700 ms-3"
+            >16.00-Selesai</a
+          >
+        </div>
+        <p class="mb-6 text-neutral-700 dark:text-neutral-200">
+        </p>
+<a href="https://maps.app.goo.gl/wCPuWYo33gZotoVU7">
+            <button
+          type="button"
+          class="inline-block rounded border-2 border-info px-4 pb-[3px] pt-[4px] text-xs font-medium uppercase leading-normal text-info transition duration-150 ease-in-out hover:border-info-600 hover:bg-neutral-500 hover:bg-opacity-10 hover:text-info-600 focus:border-info-600 focus:text-info-600 focus:outline-none focus:ring-0 active:border-info-700 active:text-info-700 dark:hover:bg-neutral-100 dark:hover:bg-opacity-10"
+          data-twe-ripple-init>
+          Lokasi Klik Disini
+        </button>
+</a>
+      </div>
+    </div>
+  </li>
+
+  <!--Second item-->
+  <li>
+    <div class="flex-start md:flex">
+      <div
+        class="-ms-[13px] flex h-[25px] w-[25px] items-center justify-center rounded-full bg-yellow-600 text-info-700">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="h-4 w-4">
+          <path
+            fill-rule="evenodd"
+            d="M6.75 2.25A.75.75 0 017.5 3v1.5h9V3A.75.75 0 0118 3v1.5h.75a3 3 0 013 3v11.25a3 3 0 01-3 3H5.25a3 3 0 01-3-3V7.5a3 3 0 013-3H6V3a.75.75 0 01.75-.75zm13.5 9a1.5 1.5 0 00-1.5-1.5H5.25a1.5 1.5 0 00-1.5 1.5v7.5a1.5 1.5 0 001.5 1.5h13.5a1.5 1.5 0 001.5-1.5v-7.5z"
+            clip-rule="evenodd" />
+        </svg>
+      </div>
+      <div
+        class="mb-10 ms-6 block max-w-md rounded-lg bg-neutral-50 p-6 shadow-md shadow-black/5 dark:bg-neutral-700 dark:shadow-black/10">
+        <div class="mb-4 flex justify-between">
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700"
+            >JUM'AT</a
+          >
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700 ms-3"
+            >16.00-Selesai</a
+          >
+        </div>
+        <p class="mb-6 text-neutral-700 dark:text-neutral-200">
+        </p>
+<a href="https://maps.app.goo.gl/wCPuWYo33gZotoVU7">
+            <button
+          type="button"
+          class="inline-block rounded border-2 border-info px-4 pb-[3px] pt-[4px] text-xs font-medium uppercase leading-normal text-info transition duration-150 ease-in-out hover:border-info-600 hover:bg-neutral-500 hover:bg-opacity-10 hover:text-info-600 focus:border-info-600 focus:text-info-600 focus:outline-none focus:ring-0 active:border-info-700 active:text-info-700 dark:hover:bg-neutral-100 dark:hover:bg-opacity-10"
+          data-twe-ripple-init>
+          Lokasi Klik Disini
+        </button>
+</a>
+      </div>
+    </div>
+  </li>
+
+  <!--Third item-->
+    <li>
+    <div class="flex-start md:flex">
+      <div
+        class="-ms-[13px] flex h-[25px] w-[25px] items-center justify-center rounded-full bg-yellow-600 text-info-700">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="h-4 w-4">
+          <path
+            fill-rule="evenodd"
+            d="M6.75 2.25A.75.75 0 017.5 3v1.5h9V3A.75.75 0 0118 3v1.5h.75a3 3 0 013 3v11.25a3 3 0 01-3 3H5.25a3 3 0 01-3-3V7.5a3 3 0 013-3H6V3a.75.75 0 01.75-.75zm13.5 9a1.5 1.5 0 00-1.5-1.5H5.25a1.5 1.5 0 00-1.5 1.5v7.5a1.5 1.5 0 001.5 1.5h13.5a1.5 1.5 0 001.5-1.5v-7.5z"
+            clip-rule="evenodd" />
+        </svg>
+      </div>
+      <div
+        class="mb-10 ms-6 block max-w-md rounded-lg bg-neutral-50 p-6 shadow-md shadow-black/5 dark:bg-neutral-700 dark:shadow-black/10">
+        <div class="mb-4 flex justify-between">
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700"
+            >MINGGU</a
+          >
+          <a
+            href="#!"
+            class="text-sm text-info transition duration-150 ease-in-out hover:text-info-600 focus:text-info-600 active:text-info-700 ms-3"
+            >07.00-Selesai</a
+          >
+        </div>
+        <p class="mb-6 text-neutral-700 dark:text-neutral-200">
+        </p>
+<a href="https://maps.app.goo.gl/wCPuWYo33gZotoVU7">
+            <button
+          type="button"
+          class="inline-block rounded border-2 border-info px-4 pb-[3px] pt-[4px] text-xs font-medium uppercase leading-normal text-info transition duration-150 ease-in-out hover:border-info-600 hover:bg-neutral-500 hover:bg-opacity-10 hover:text-info-600 focus:border-info-600 focus:text-info-600 focus:outline-none focus:ring-0 active:border-info-700 active:text-info-700 dark:hover:bg-neutral-100 dark:hover:bg-opacity-10"
+          data-twe-ripple-init>
+          Lokasi Klik Disini
+        </button>
+</a>
+      </div>
+    </div>
+  </li>
+
+</ol>
+<!--  jadwal latihan end -->
+
+
+
+
+
+
+<!--  galery start -->
+<!-- Photo Gallery Section -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <span class="text-yellow-600 font-semibold">OUR GALLERY</span>
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mt-4">Captured Moments</h2>
+      <p class="max-w-3xl mx-auto text-gray-600 mt-6 text-lg">A visual journey through our most memorable events and projects</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <!-- Gallery Item 1 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 1.jpeg" 
+          alt="Concert crowd" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">June</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 2 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 7.jpeg" 
+          alt="Team building" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">May</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 3 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 2.jpeg" 
+          alt="Office meeting" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">April</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 4 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 6.jpeg" 
+          alt="Team celebration" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">March </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 5 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 3.jpeg" 
+          alt="Conference" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">February </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 6 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 8.jpeg" 
+          alt="Volunteering" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">January</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 7 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 4.jpeg" 
+          alt="Award ceremony" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">December</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Item 8 -->
+      <div class="group relative overflow-hidden rounded-lg aspect-square">
+        <img 
+          src="/foto/foto 5.jpeg" 
+          alt="Office party" 
+          class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+        >
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+          <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+            <h3 class="text-white text-xl font-bold"></h3>
+            <p class="text-white/80 mt-1">November</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<a href="https://wa.me/62895405441428?text=Halo Admin SSB Jalal Jalil, saya ingin mendaftarkan anak saya untuk bergabung. Mohon info usia yang diterima, jadwal latihan, dan biaya pendaftarannya ya. Terima kasih.">
+      <div class="text-center mt-16">
+      <button class="px-8 py-3 bg-yellow-600 text-white font-medium rounded-lg hover:bg-rose-700 transition-colors shadow-lg">
+        GABUNG SEKARANG
+      </button>
+    </div>
+</a>
+  </div>
+</section>
+<!-- galery end -->
+
+
+
+
+<!-- partner START -->
+ <section class="py-12 bg-yellow-600">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-dark text-sm mb-2 font-medium uppercase tracking-wider"></p>
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Our Partners</h2>
+        <p class="text-dark max-w-3xl mx-auto">
+          We collaborate with forward-thinking companies to create meaningful impact and drive growth.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <!-- Logo Cards -->
+<a href="">
+            <div class="logo-card bg-white rounded-2xl py-6 px-3 shadow-sm flex items-center justify-center">
+          <img src="/foto/wong kudus.jpg" alt="wong kudus" class="logo-img h-55">
+        </div>
+</a>
+
+<a href="https://www.instagram.com/lapangan_jalaljalil_au?igsh=MWFyNnRsNXAwbGJteg==">
+            <div class="logo-card bg-white rounded-2xl py-6 px-3 shadow-sm flex items-center justify-center">
+          <img src="/foto/Stadion jalal jalil.jpeg" alt="stadion" class="logo-img h-55">
+        </div>
+</a>
+
+<a href="https://www.instagram.com/pikof_it?igsh=MTJ4eG84eXZ6eWowZQ==">
+            <div class="logo-card bg-white rounded-2xl py-6 px-3 shadow-sm flex items-center justify-center">
+          <img src="/foto/pikofit.jpeg" alt="pikofit" class="logo-img h-55">
+        </div>
+</a>
+
+      </div>
+    </div>
+    <!-- Logo Cards end -->
+               <div class="text-center mt-12">
+                <p class="text-dark mb-6">Want to join our growing list of partners?</p>
+                <a href="https://wa.me/62895405441428?text=“Halo, saya tertarik menjadi partner sponsor SSB. Mohon info lebih lanjut ya. Terima kasih " class="inline-block bg-gray-900 text-white px-6 py-3 border border-gray-900 font-medium hover:bg-gray-800 transition-colors duration-300">
+                    Become a Partner
+                </a>
+            </div>
+  </section>
+<!-- partner END -->
+
+
+
+<!-- FOOTER START -->
+<footer class="bg-gray-300">
+    <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="md:flex md:justify-between">
+          <div class="mb-6 md:mb-0">
+              <a href="https://flowbite.com/" class="flex items-center">
+                  <img src="/foto/LOGO JJS.jpeg" class="h-7 me-3" alt="FlowBite Logo" />
+                  <span class="text-heading self-center text-2xl font-semibold whitespace-nowrap">JJSS</span>
+              </a>
+              <a href="https://maps.app.goo.gl/wCPuWYo33gZotoVU7">
+                <span>Karang Sari, Kec. Neglasari, Kota Tangerang, Banten 15121</span>
+              </a>
+          </div>
+          <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-2">
+              <div>
+                  <h2 class="text-yellow-600 mb-6  font-semibold text-heading uppercase">ABOUT JJSS</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="/Tentang Kami/" class="hover:underline">Profile</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="/Manajemen/index.html" class="hover:underline">Manajemen</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="/COACH/index.html" class="hover:underline">Coaches</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="/Merchandise/" class="hover:underline ">Merchandise</a>
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-yellow-600 font-semibold text-heading uppercase">Follow Us</h2>
+                  <ul class="text-body font-medium">
+                      <li class="mb-4">
+                          <a href="https://wa.me/62895405441428" class="hover:underline">Whatsapp</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://discord.gg/4eeurUVvTy" class="hover:underline">Tiktok</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://www.instagram.com/jjsoccerschool?igsh=MTg4cWpweHcybGFrYg==" class="hover:underline">Instagram</a>
+                      </li>
+                      <li class="mb-4">
+                          <a href="https://maps.app.goo.gl/wCPuWYo33gZotoVU7" class="hover:underline ">Location</a>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+      <div class="sm:flex sm:items-center sm:justify-between">
+          <span class="text-sm text-body sm:text-center">© 2026 <a href="" class="hover:underline">JJSS™</a>. All Rights Reserved.
+          </span>
+          <div class="flex mt-4 sm:justify-center sm:mt-0">
+
+            <a href="https://www.instagram.com/jjsoccerschool?igsh=MTg4cWpweHcybGFrYg==" class="text-body hover:text-heading ms-5">
+                <svg class="w-7 h-7" fill="#000000" height="200px" width="200px" version="1.1" id="Shopicons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <style type="text/css"> .st0{fill:none;} </style> <g> <path class="st0" d="M0,0h48v48H0V0z"></path> <path d="M36,4H12c-4.4,0-8,3.6-8,8v24c0,4.4,3.6,8,8,8h24c4.4,0,8-3.6,8-8V12C44,7.6,40.4,4,36,4z M24,34c-5.5,0-10-4.5-10-10 s4.5-10,10-10s10,4.5,10,10S29.5,34,24,34z M35,15c-1.1,0-2-0.9-2-2c0-1.1,0.9-2,2-2s2,0.9,2,2C37,14.1,36.1,15,35,15z"></path> </g> </g></svg>
+                <span class="sr-only">INSTAGRAM</span>
+            </a>
+
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M16.8218 5.1344C16.0887 4.29394 15.648 3.19805 15.648 2H14.7293C14.9659 3.3095 15.7454 4.43326 16.8218 5.1344Z" fill="#000000"></path> <path d="M8.3218 11.9048C6.73038 11.9048 5.43591 13.2004 5.43591 14.7931C5.43591 15.903 6.06691 16.8688 6.98556 17.3517C6.64223 16.8781 6.43808 16.2977 6.43808 15.6661C6.43808 14.0734 7.73255 12.7778 9.324 12.7778C9.62093 12.7778 9.90856 12.8288 10.1777 12.9124V9.40192C9.89927 9.36473 9.61628 9.34149 9.324 9.34149C9.27294 9.34149 9.22654 9.34614 9.1755 9.34614V12.0394C8.90176 11.9558 8.61873 11.9048 8.3218 11.9048Z" fill="#000000"></path> <path d="M19.4245 6.67608V9.34614C17.6429 9.34614 15.9912 8.77501 14.6456 7.80911V14.7977C14.6456 18.2851 11.8108 21.127 8.32172 21.127C6.97621 21.127 5.7235 20.6998 4.69812 19.98C5.8534 21.2198 7.50049 22 9.32392 22C12.8083 22 15.6478 19.1627 15.6478 15.6707V8.68211C16.9933 9.64801 18.645 10.2191 20.4267 10.2191V6.78293C20.0787 6.78293 19.7446 6.74574 19.4245 6.67608Z" fill="#000000"></path> <path d="M14.6456 14.7977V7.80911C15.9912 8.77501 17.6429 9.34614 19.4245 9.34614V6.67608C18.3945 6.45788 17.4899 5.90063 16.8218 5.1344C15.7454 4.43326 14.9704 3.3095 14.7245 2H12.2098L12.2051 15.7775C12.1495 17.3192 10.8782 18.5591 9.32393 18.5591C8.35884 18.5591 7.50977 18.0808 6.98085 17.3564C6.06219 16.8688 5.4312 15.9076 5.4312 14.7977C5.4312 13.205 6.72567 11.9094 8.31708 11.9094C8.61402 11.9094 8.90168 11.9605 9.17079 12.0441V9.35079C5.75598 9.42509 3 12.2298 3 15.6707C3 17.3331 3.64492 18.847 4.69812 19.98C5.7235 20.6998 6.97621 21.127 8.32172 21.127C11.8061 21.127 14.6456 18.2851 14.6456 14.7977Z" fill="#000000"></path> </g></svg>
+            <span class="sr-only">TIKTOK page</span>
+            </a>
+
+            <a href="https://wa.me/62895405441428" class="text-body hover:text-heading ms-5">
+               <svg class="w-7 h-7" fill="#000000" viewBox="0 0 256 256" id="Flat" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path d="M128.00049,24a104.0281,104.0281,0,0,0-91.189,154.041l-8.54687,29.915A15.99944,15.99944,0,0,0,48.044,227.73635l29.916-8.54688A104.00728,104.00728,0,1,0,128.00049,24ZM152.125,192c-.0293.02344-.084,0-.126,0A87.99949,87.99949,0,0,1,64,103.876,36.01385,36.01385,0,0,1,100,68,14.92643,14.92643,0,0,1,112.93066,75.503l11.69092,20.46094a16.01674,16.01674,0,0,1-.17187,16.16992l-7.11084,11.85156a40.03607,40.03607,0,0,0,14.67627,14.67676l11.85107-7.11133a16.01883,16.01883,0,0,1,16.17041-.17285l20.45947,11.69141A14.9238,14.9238,0,0,1,188,156,36.01427,36.01427,0,0,1,152.125,192Z"></path> <path d="M136.4502,154.6592a7.99584,7.99584,0,0,1-7.397.43652,56.03179,56.03179,0,0,1-28.14892-28.14843,7.99972,7.99972,0,0,1,.43652-7.39746l9.38867-15.64844L99.36328,84.00979A19.99027,19.99027,0,0,0,80,103.89748,72.00036,72.00036,0,0,0,152,176h.10254a19.99027,19.99027,0,0,0,19.88769-19.36328l-19.8916-11.36621Z"></path> </g> </g></svg>
+                <span class="sr-only">WHATSAPP account</span>
+            </a>
+          </div>
+      </div>
+    </div>
+</footer>
+<!-- FOOTER END -->
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+</html>
